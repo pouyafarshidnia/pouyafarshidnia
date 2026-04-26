@@ -1,43 +1,14 @@
-# Hi, I'm Pouya Farshidnia
+<h2>Pouya Farshidnia | Backend Developer</h2>
 
-PHP Back-End Developer (Laravel)
+I'm a backend developer focused on building scalable and maintainable systems using Laravel, Wordpress.  
+I enjoy designing CRM platforms, automation tools, and optimizing real-world business workflows.
 
----
+- 🧠 Currently exploring: AI-powered systems & automation workflows  
+- 🧰 Regularly using: PHP, Laravel, Wordpress,  MySQL, Livewire, Tailwind, JavaScript, Alpine  
+- 💡 Also experienced in: REST APIs, CRM development, Telegram bots, performance optimization  
 
-## About Me
-
-Backend developer with 3+ years of experience building scalable web applications.  
-Focused on Laravel, CRM systems, and automation solutions (including AI and Telegram bots).
-
----
-
-## Tech Stack
+<h4>🛠 Technologies I Work With <br></h4>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,js,tailwind,docker,linux" />
-  <img src="ai.png" alt="AI" height="48" style="vertical-align: middle; margin-left: 6px;" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,wordpress,mysql,js,tailwind,docker,linux" />
 </p>
-
----
-
-## Experience
-
-**PHP Back-End Developer — Ezzati Academy**  
-Apr 2023 – Present  
-- Refactoring legacy systems to Laravel  
-- Building CRM features (reports, licensing, payments)  
-- Developing automation tools & Telegram bots  
-
-**Theme & Plugin Developer — RTL Theme**  
-- Developed and sold WordPress themes & plugins  
-
-**Instructor — Codeyad Academy**  
-- Teaching WordPress & Laravel (AI-based projects)
-
----
-
-## Links
-
-- 🌐 https://pouyafarshidnia.com  
-- 💼 https://linkedin.com/in/pouya-farshidnia-8646a8376  
-- 📧 pouyafarshidnia@gmail.com
